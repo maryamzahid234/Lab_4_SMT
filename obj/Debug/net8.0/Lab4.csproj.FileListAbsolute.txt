@@ -1,0 +1,14 @@
+C:\Users\DELL Latitude 5400\Downloads\Labs_4_to_6_CSharp_Source\Lab4\bin\Debug\net8.0\Lab4.exe
+C:\Users\DELL Latitude 5400\Downloads\Labs_4_to_6_CSharp_Source\Lab4\bin\Debug\net8.0\Lab4.deps.json
+C:\Users\DELL Latitude 5400\Downloads\Labs_4_to_6_CSharp_Source\Lab4\bin\Debug\net8.0\Lab4.runtimeconfig.json
+C:\Users\DELL Latitude 5400\Downloads\Labs_4_to_6_CSharp_Source\Lab4\bin\Debug\net8.0\Lab4.dll
+C:\Users\DELL Latitude 5400\Downloads\Labs_4_to_6_CSharp_Source\Lab4\bin\Debug\net8.0\Lab4.pdb
+C:\Users\DELL Latitude 5400\Downloads\Labs_4_to_6_CSharp_Source\Lab4\obj\Debug\net8.0\Lab4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL Latitude 5400\Downloads\Labs_4_to_6_CSharp_Source\Lab4\obj\Debug\net8.0\Lab4.AssemblyInfoInputs.cache
+C:\Users\DELL Latitude 5400\Downloads\Labs_4_to_6_CSharp_Source\Lab4\obj\Debug\net8.0\Lab4.AssemblyInfo.cs
+C:\Users\DELL Latitude 5400\Downloads\Labs_4_to_6_CSharp_Source\Lab4\obj\Debug\net8.0\Lab4.csproj.CoreCompileInputs.cache
+C:\Users\DELL Latitude 5400\Downloads\Labs_4_to_6_CSharp_Source\Lab4\obj\Debug\net8.0\Lab4.dll
+C:\Users\DELL Latitude 5400\Downloads\Labs_4_to_6_CSharp_Source\Lab4\obj\Debug\net8.0\refint\Lab4.dll
+C:\Users\DELL Latitude 5400\Downloads\Labs_4_to_6_CSharp_Source\Lab4\obj\Debug\net8.0\Lab4.pdb
+C:\Users\DELL Latitude 5400\Downloads\Labs_4_to_6_CSharp_Source\Lab4\obj\Debug\net8.0\Lab4.genruntimeconfig.cache
+C:\Users\DELL Latitude 5400\Downloads\Labs_4_to_6_CSharp_Source\Lab4\obj\Debug\net8.0\ref\Lab4.dll
